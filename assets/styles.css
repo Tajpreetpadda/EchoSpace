@@ -1,0 +1,6 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&display=swap');
+h1,h2,h3{font-family:'Sora',sans-serif;letter-spacing:-.02em}
+.hero{padding:2rem;border-radius:20px;background:linear-gradient(120deg,#2b2170,#5a2f8f)}
+.hero h1{margin:0;font-size:clamp(2rem,6vw,3.5rem);color:#fff}
+.hero p{color:#e4dcff;margin:.3rem 0 0}
+[data-testid="stMetric"]{background:#211C45;border-left:3px solid #8B6CFF;padding:.8rem 1rem;border-radius:8px}
